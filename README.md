@@ -1,5 +1,7 @@
 # Radiograph Ready
 
+[Inspect the imaging baseline](#exploratory-ml-baseline) · [Run locally](#local-development) · [Review evaluation plans](#agent-evaluation-roadmap)
+
 Single-page research site for Radiograph Ready, research on AI assessment of
 dental X-ray image quality before diagnosis. The current page leads with an
 810-row model-rated workbook and exploratory image-feature baseline, with
